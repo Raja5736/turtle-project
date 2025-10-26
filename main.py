@@ -1,0 +1,17 @@
+import turtle
+turtle.Screen().bgcolor("green")
+turtle.Screen().setup(800,600)
+draw=turtle.Turtle()
+draw.fillcolor("yellow")
+draw.begin_fill()
+draw.pencolor("red")
+draw.forward(100)
+draw.right(90)
+draw.forward(100)
+draw.right(90)
+draw.forward(100)
+draw.right(90)
+draw.forward(100)
+draw.end_fill()
+turtle.done()
+
